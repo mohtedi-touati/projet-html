@@ -1,0 +1,103 @@
+/* Couleurs du site */
+:root {  /* variables mta3 el alwen lel site el kol */
+  --bleu: #12486b;  /* loun azra9 */
+  --orange: #d96c2c;  /* loun bortou9ali */
+  --creme: #fbf6ee;  /* loun creme */
+}  /* toufa el regle */
+
+body {  /* style mta3 el page el kol */
+  background-color: var(--creme);  /* loun el khalfiya creme */
+  font-family: "Segoe UI", Arial, sans-serif;  /* naw3 el kitba (ken el loul ma famech yekhou elli ba3dou) */
+}  /* toufa el regle */
+
+/* Mode sombre */
+[data-bs-theme="dark"] body {  /* style mta3 body fil mode sombre */
+  background-color: #17202a;  /* khalfiya gham9a */
+}  /* toufa el regle */
+
+h1, h2 {  /* el 3anawin el kbar */
+  font-family: Georgia, serif;  /* naw3 kitba lel 3anawin */
+}  /* toufa el regle */
+
+/* Navigation et pied de page */
+.navbar, footer {  /* el barre mta3 navigation w el pied de page */
+  background-color: var(--bleu);  /* khalfiya zarqa */
+  color: white;  /* el kitba bidha */
+}  /* toufa el regle */
+
+.navbar .nav-link.active {  /* el lien mta3 el page elli enti fiha */
+  border-bottom: 2px solid var(--orange);  /* khatt bortou9ali ta7tou */
+}  /* toufa el regle */
+
+/* Grande bannière de la page d'accueil */
+.hero {  /* el banniere el kbira fil accueil */
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),  /* tab9a k7la chfafa bech el kitba tban */
+              url("../images/salle.svg") center / cover;  /* taswira el khalfiya, fil west w tghatti el blasa */
+  color: white;  /* el kitba bidha */
+  padding: 130px 0;  /* farghh 130px men fou9 w men louta */
+}  /* toufa el regle */
+
+/* Titre des autres pages */
+.page-header {  /* el titre mta3 el pages lokhrin */
+  background-color: var(--orange);  /* khalfiya bortou9aliya */
+  color: white;  /* el kitba bidha */
+  padding: 40px 15px;  /* farghh dekhel el blasa */
+}  /* toufa el regle */
+
+/* Boutons */
+.btn-principal,  /* el bouton el ra2isi */
+.btn-principal:hover {  /* ki el souris fou9 el bouton ra2isi */
+  background-color: var(--orange);  /* khalfiya bortou9aliya */
+  color: white;  /* el kitba bidha */
+}  /* toufa el regle */
+
+.btn-principal:hover {  /* ki el souris fou9 el bouton ra2isi */
+  filter: brightness(0.9);  /* nghamm9ou el loun chwaya */
+}  /* toufa el regle */
+
+.btn-filtre {  /* boutons el filtre */
+  border: 1px solid var(--orange);  /* itar bortou9ali rqi9 */
+}  /* toufa el regle */
+
+.btn-filtre:hover,  /* ki el souris fou9 bouton el filtre */
+.btn-filtre.active {  /* wala ki ykoun mkhtar */
+  background-color: var(--orange) !important;  /* khalfiya bortou9aliya (obligatoire) */
+  color: white !important;  /* kitba bidha (obligatoire) */
+}  /* toufa el regle */
+
+/* Cartes des plats */
+.card {  /* el cartes mta3 el plats */
+  overflow: hidden;  /* ma yokhrej chay 3la el carte */
+  transition: transform 0.3s;  /* el 7araka tji bchwaya (0.3 secondes) */
+}  /* toufa el regle */
+
+.card:hover {  /* ki el souris fou9 el carte */
+  transform: translateY(-5px);  /* tetla3 5px lfou9 */
+}  /* toufa el regle */
+
+.prix {  /* el soum */
+  color: var(--orange);  /* kitba bortou9aliya */
+  font-weight: bold;  /* kitba ghlidha */
+  font-size: 1.2rem;  /* kitba akbar chwaya */
+}  /* toufa el regle */
+
+/* Galerie */
+.photo {  /* tsawer el galerie */
+  cursor: pointer;  /* el souris twalli yad */
+  transition: opacity 0.3s;  /* taghyir el chafafiya bchwaya */
+}  /* toufa el regle */
+
+.photo:hover {  /* ki el souris fou9 el taswira */
+  opacity: 0.8;  /* twalli chfafa chwaya */
+}  /* toufa el regle */
+
+/* Formulaire et carte */
+.formulaire {  /* el formulaire mta3 reservation */
+  max-width: 800px;  /* 3ardh maximum 800px */
+}  /* toufa el regle */
+
+.carte {  /* el carte Google Maps */
+  width: 100%;  /* te5ou el 3ardh el kol */
+  height: 300px;  /* toul 300px */
+  border: 0;  /* bla itar */
+}  /* toufa el regle */

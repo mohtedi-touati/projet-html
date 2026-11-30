@@ -1,0 +1,100 @@
+<!DOCTYPE html>  <!-- n9oulou lel navigateur elli hedha HTML5 -->
+<html lang="fr">  <!-- bidayet el page, el lougha francais -->
+<head>  <!-- bidayet el head (ma3loumet 3al page) -->
+  <meta charset="UTF-8">  <!-- bech el accents yban s7a7 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- bech el page tet2a9lem m3a el telephone (responsive) -->
+  <title>Accueil | Dar El Yasmine</title>  <!-- esm el page fil onglet -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">  <!-- nzidou el CSS mta3 Bootstrap -->
+  <link href="css/style.css" rel="stylesheet">  <!-- nzidou el CSS mte3na (ba3d Bootstrap) -->
+</head>  <!-- toufa el head -->
+<body>  <!-- bidayet el contenu elli yban -->
+
+  <!-- Barre de navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">  <!-- barre de navigation, tetjma3 fil ecran sghir w to9od l fou9 -->
+    <div class="container">  <!-- container: ywassat el contenu -->
+      <a class="navbar-brand" href="index.html">  <!-- esm el restaurant, ki tenzel yhezek lel accueil -->
+        <img src="images/logo.svg" alt="Logo" width="40" height="40"> Dar El Yasmine  <!-- el logo w el esm -->
+      </a>  <!-- toufa el lien -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-label="Ouvrir le menu">  <!-- bouton el menu fil telephone -->
+        <span class="navbar-toggler-icon"></span>  <!-- el icone (3 khtout) -->
+      </button>  <!-- toufa el bouton -->
+      <div class="collapse navbar-collapse" id="menuNav">  <!-- el blasa elli tet7al w tetsakker -->
+        <ul class="navbar-nav ms-auto">  <!-- lista el liens, 3al ymin -->
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>  <!-- lien lel page Accueil -->
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>  <!-- lien lel page À propos -->
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>  <!-- lien lel page Menu -->
+          <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>  <!-- lien lel page Galerie -->
+          <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>  <!-- lien lel page Réservation -->
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>  <!-- lien lel page Contact -->
+        </ul>  <!-- toufa el lista -->
+        <button id="btnTheme" class="btn btn-outline-light btn-sm ms-lg-3">Mode sombre</button>  <!-- bouton mta3 el mode sombre -->
+      </div>  <!-- toufa el div -->
+    </div>  <!-- toufa el div -->
+  </nav>  <!-- toufa el navigation -->
+
+  <main>  <!-- el contenu el ra2isi -->
+    <section class="hero text-center">  <!-- el banniere el kbira -->
+      <div class="container">  <!-- container: ywassat el contenu -->
+        <h1>Bienvenue à Dar El Yasmine</h1>  <!-- el titre el kbir -->
+        <p class="lead">Les saveurs de la cuisine tunisienne, au cœur de Kélibia.</p>  <!-- jomla ta3rif bkitba kbira -->
+        <a href="reservation.html" class="btn btn-principal btn-lg m-2">Réserver une table</a>  <!-- bouton yhez lel reservation -->
+        <a href="menu.html" class="btn btn-outline-light btn-lg m-2">Voir le menu</a>  <!-- bouton yhez lel menu -->
+      </div>  <!-- toufa el div -->
+    </section>  <!-- toufa el partie -->
+
+    <section class="container py-5">  <!-- partie jdida, container ywassat el contenu -->
+      <h2 class="text-center mb-4">Nos spécialités</h2>  <!-- titre el partie -->
+      <div class="row g-4">  <!-- satr Bootstrap, g ya3ni farghh bin el colonnes -->
+        <div class="col-md-6 col-lg-4">  <!-- colonne: 1 fil telephone, 2 fil tablette, 3 fil ordinateur -->
+          <div class="card h-100">  <!-- carte, el cartes el kol nafs el toul -->
+            <img src="images/couscous.svg" class="card-img-top" alt="Couscous au poisson">  <!-- taswira l fou9 mta3 el carte -->
+            <div class="card-body">  <!-- el dekhel mta3 el carte -->
+              <h3 class="card-title h5">Couscous au poisson</h3>  <!-- esm el plat -->
+              <p class="card-text">Semoule, poisson frais et légumes.</p>  <!-- wasf el plat -->
+              <p class="prix">28 DT</p>  <!-- el soum -->
+            </div>  <!-- toufa el div -->
+          </div>  <!-- toufa el div -->
+        </div>  <!-- toufa el div -->
+        <div class="col-md-6 col-lg-4">  <!-- colonne: 1 fil telephone, 2 fil tablette, 3 fil ordinateur -->
+          <div class="card h-100">  <!-- carte, el cartes el kol nafs el toul -->
+            <img src="images/brik.svg" class="card-img-top" alt="Brik à l'œuf">  <!-- taswira l fou9 mta3 el carte -->
+            <div class="card-body">  <!-- el dekhel mta3 el carte -->
+              <h3 class="card-title h5">Brik à l'œuf</h3>  <!-- esm el plat -->
+              <p class="card-text">Feuille croustillante, œuf, thon et persil.</p>  <!-- wasf el plat -->
+              <p class="prix">5 DT</p>  <!-- el soum -->
+            </div>  <!-- toufa el div -->
+          </div>  <!-- toufa el div -->
+        </div>  <!-- toufa el div -->
+        <div class="col-md-6 col-lg-4">  <!-- colonne: 1 fil telephone, 2 fil tablette, 3 fil ordinateur -->
+          <div class="card h-100">  <!-- carte, el cartes el kol nafs el toul -->
+            <img src="images/baklawa.svg" class="card-img-top" alt="Baklawa">  <!-- taswira l fou9 mta3 el carte -->
+            <div class="card-body">  <!-- el dekhel mta3 el carte -->
+              <h3 class="card-title h5">Baklawa</h3>  <!-- esm el plat -->
+              <p class="card-text">Pâtisserie aux amandes et au miel.</p>  <!-- wasf el plat -->
+              <p class="prix">9 DT</p>  <!-- el soum -->
+            </div>  <!-- toufa el div -->
+          </div>  <!-- toufa el div -->
+        </div>  <!-- toufa el div -->
+      </div>  <!-- toufa el div -->
+    </section>  <!-- toufa el partie -->
+
+    <section class="container text-center">  <!-- partie jdida, container ywassat el contenu -->
+      <div class="row g-4">  <!-- satr Bootstrap, g ya3ni farghh bin el colonnes -->
+        <div class="col-md-4"><h3 class="h5">Produits frais</h3><p>Légumes et poissons choisis chaque matin.</p></div>  <!-- colonne fiha titre w ma3louma -->
+        <div class="col-md-4"><h3 class="h5">Recettes familiales</h3><p>Des plats préparés comme à la maison.</p></div>  <!-- colonne fiha titre w ma3louma -->
+        <div class="col-md-4"><h3 class="h5">Horaires</h3><p>Mardi au dimanche, de 12h à 23h.<br>Fermé le lundi.</p></div>  <!-- colonne fiha titre w ma3louma -->
+      </div>  <!-- toufa el div -->
+    </section>  <!-- toufa el partie -->
+  </main>  <!-- toufa el contenu el ra2isi -->
+
+  <!-- Pied de page -->
+  <footer class="text-center py-4 mt-5">  <!-- pied de page -->
+    <p class="mb-1"><strong>Dar El Yasmine</strong> : cuisine tunisienne traditionnelle</p>  <!-- esm el restaurant w el ikhtisas -->
+    <p class="mb-1">Kélibia, Tunisie | +216 00 000 000</p>  <!-- paragraphe (texte) -->
+    <small>&copy; 2026 Dar El Yasmine (restaurant fictif, projet scolaire)</small>  <!-- 7a9ou9 el site -->
+  </footer>  <!-- toufa el footer -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>  <!-- JavaScript mta3 Bootstrap (menu w fenetre) -->
+  <script src="js/script.js"></script>  <!-- el JavaScript mte3na -->
+</body>  <!-- toufa el body -->
+</html>  <!-- toufa el page -->
